@@ -49,4 +49,4 @@ An empirical market-risk investigation testing whether a single **static CAPM be
 
 **Sanika Patil**
 PGDM Finance (Batch 2025–2027), N. L. Dalmia Institute of Management Studies & Research
-[@sanikapatil-fin](https://github.com/sanikapatil-fin) · [sanika.anil.patil@nldalmia.edu.in](mailto:sanika.anil.patil@nldalmia.edu.in)
+[@sanikapatil-fin](https://github.com/sanikapatil-fin) · [LinkedIn](https://www.linkedin.com/in/sanikapatilfin/) · [sanika.anil.patil@nldalmia.edu.in](mailto:sanika.anil.patil@nldalmia.edu.in)
